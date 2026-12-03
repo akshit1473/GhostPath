@@ -38,6 +38,4 @@ GhostPath audits the local shell `PATH` for command search-order hijacking risks
 
 ## Architecture
 
-```mermaid
-graph TD
-    UI[Web UI: index.html +
+
